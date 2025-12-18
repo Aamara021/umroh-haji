@@ -1,0 +1,2157 @@
+/* Reset dan Font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5dc; /* Cream */
+    color: #5d4e37; /* Coklat susu */
+    line-height: 1.6;
+    scroll-behavior: smooth; /* Smooth scroll untuk navigasi */
+}
+
+/* Header dan Nav */
+header {
+    background-color: #d2b48c; /* Coklat susu */
+    padding: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+ul {
+    list-style: none;
+    display: flex;
+}
+li {
+    margin-left: 1rem;
+}
+a {
+    text-decoration: none;
+    color: #5d4e37;
+    transition: color 0.3s, transform 0.2s;
+}
+a:hover {
+    color: #8b4513; /* Coklat gelap untuk hover */
+    transform: scale(1.05);
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    text-align: center;
+    padding: 2rem 1rem;
+    min-height: 400px;
+}
+.hero-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    background: rgba(0,0,0,0.6);
+    padding: 1.5rem;
+    border-radius: 10px;
+    max-width: 600px;
+}
+.btn {
+    display: inline-block;
+    background-color: #d2b48c;
+    color: #5d4e37;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+    margin-top: 1rem;
+}
+.btn:hover {
+    background-color: #8b4513;
+    transform: translateY(-2px);
+}
+
+/* Content Sections */
+.content {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1rem;
+}
+h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #5d4e37;
+}
+
+/* Profil */
+.profil-container {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.profil-img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+/* Visi Misi */
+.visi-misi {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Alasan */
+.alasan-list {
+    list-style: disc;
+    padding-left: 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Galeri */
+.galeri-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+    justify-items: center;
+}
+.galeri-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.galeri-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* Daftar (Google Form) */
+#daftar iframe {
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Kontak */
+.kontak-info {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 1rem;
+}
+#kontak iframe {
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    background-color: #d2b48c;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    color: #5d4e37;
+}
+
+/* Responsivitas */
+@media (max-width: 768px) {
+    .profil-container {
+        flex-direction: column;
+    }
+    .visi-misi {
+        flex-direction: column;
+    }
+    .galeri-grid {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+}
+/* ================== GLOBAL ================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=El+Messiri:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #fdf9f2;
+}
+
+/* ================= NAVBAR =================== */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+    background: #ffffffcc;
+    backdrop-filter: blur(8px);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+}
+
+nav .logo {
+    font-size: 26px;
+    font-weight: 700;
+    font-family: 'El Messiri', sans-serif;
+    color: #c49a50;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #5a4728;
+    font-size: 17px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #c49a50;
+}
+
+/* ================ HERO SECTION =================== */
+.hero {
+    margin-top: 0 !important;   /* Hapus ruang putih */
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(72%);
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(6px);
+    padding: 45px 40px;
+    border-radius: 20px;
+    text-align: center;
+    width: 75%;
+    max-width: 770px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.15);
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 12px;
+    font-family: 'El Messiri', sans-serif;
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+.hero-text p {
+    font-size: 19px;
+    margin-bottom: 25px;
+    color: #f2f2f2;
+}
+
+.btn {
+    background: linear-gradient(135deg, #d6ae71, #b88a37);
+    padding: 15px 32px;
+    border-radius: 10px;
+    color: white;
+    font-size: 17px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #b88a37, #d6ae71);
+    transform: translateY(-3px);
+}
+.hero-section {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+header {
+    margin-bottom: 0 !important;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+.hero-section {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+header {
+    margin-bottom: 0 !important;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+.hero-section img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+}
+nav {
+    margin-bottom: 0;
+}
+
+.hero-section {
+    padding-top: 0;
+    margin-top: -20px; /* Sesuaikan jika perlu */
+}
+.hero-section {
+    margin-top: -40px; /* adjust sampai pas */
+}
+/* Container utama */
+.profil-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Gambar agar responsif & rapi */
+.profil-img {
+    width: 350px;               /* Ukuran gambar boleh diganti */
+    height: 250px;              /* Tinggi konsisten */
+    object-fit: cover;          /* Biar gambar tidak gepeng & tetap rapi */
+    border-radius: 12px;        /* Sudut membulat */
+    flex-shrink: 0;             /* Tidak mengecil saat layar sempit */
+}
+
+/* Teks */
+.profil-text h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: #5a4d3a;             /* Warna lebih soft */
+}
+
+.profil-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #4a4a4a;
+    text-align: justify;
+}
+
+/* Responsif HP */
+@media (max-width: 768px) {
+    .profil-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .profil-img {
+        width: 100%;
+        height: 220px;
+    }
+}
+.profil-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 50px 60px;            /* kotak lebih besar */
+    background: #fff;
+    border-radius: 25px;
+    max-width: 1300px;             /* ⬅️ ukuran kotak diperbesar */
+    margin: 50px auto;             /* center */
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+.profil-img {
+    width: 480px;                  /* lebih besar */
+    height: 330px;
+    object-fit: cover;
+    border-radius: 15px;
+    flex-shrink: 0;
+}
+/* Title */
+#visi-misi h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #6d5634;
+    font-weight: 700;
+}
+
+/* Wrapper */
+.vm-tabs {
+    max-width: 1100px;   /* ⬅️ ukuran lebih besar & pas layar */
+    width: 90%;          /* fleksibel di semua layar */
+    margin: auto;
+    text-align: center;
+    position: relative;
+}
+
+/* Hide radio buttons */
+.vm-tabs input[type="radio"] {
+    display: none;
+}
+
+/* Tab Buttons */
+.vm-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    margin: 0 10px;
+    background: #f3e7d3;
+    color: #6d5634;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.vm-btn:hover {
+    background: #e5d4b5;
+}
+
+/* Active Button Style */
+#tab-visi:checked ~ label[for="tab-visi"],
+#tab-misi:checked ~ label[for="tab-misi"] {
+    background: #d3b17a;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Content Box */
+.vm-panel {
+    display: none;
+    background: white;
+    padding: 25px 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    font-size: 18px;
+    line-height: 1.7;
+    color: #4a4a4a;
+    margin-top: 25px;
+    animation: fade 0.3s ease-in-out;
+}
+
+/* Show the selected panel */
+#tab-visi:checked ~ #panel-visi {
+    display: block;
+}
+
+#tab-misi:checked ~ #panel-misi {
+    display: block;
+}
+
+/* Smooth animation */
+@keyframes fade {
+    from { opacity: 0; transform: translateY(5px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+.vm-panel {
+    padding: 40px 50px;      /* kotak lebih besar */
+    font-size: 19px;         /* teks lebih nyaman */
+    line-height: 1.8;
+}
+#alasan {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#alasan h2 {
+    font-size: 28px;
+    margin-bottom: 35px;
+    color: #6d542c;
+    font-weight: 700;
+}
+
+.alasan-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.alasan-card {
+    background: #fff;
+    width: 220px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.alasan-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+/* Foto dibuat seragam */
+.alasan-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;     /* gambar otomatis dipotong agar proporsional */
+    border-radius: 10px;
+}
+
+.alasan-card p {
+    font-size: 15px;
+    margin-top: 12px;
+    color: #4a4a4a;
+    line-height: 1.4;
+}
+#alasan {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#alasan h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #6d542c;
+    font-weight: 700;
+}
+
+/* Grid responsif */
+.alasan-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 35px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.alasan-card {
+    background: #fff;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.alasan-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+/* Foto lebih besar dan tetap seragam */
+.alasan-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.alasan-card p {
+    font-size: 16px;
+    margin-top: 14px;
+    color: #4a4a4a;
+    line-height: 1.5;
+}
+/* Kartu lebih besar */
+.alasan-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+/* FOTO LEBIH BESAR */
+.alasan-card img {
+    width: 100%;
+    height: 250px;   /* dari 200px → 250px (lebih besar) */
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.alasan-card p {
+    font-size: 17px;
+    margin-top: 15px;
+    color: #4a4a4a;
+    line-height: 1.5;
+}
+/* Mengubah container agar menampilkan kartu dalam satu baris */
+.alasan-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* Mengubah ukuran kartu agar lebih lebar dan tidak terlalu tinggi */
+.alasan-card {
+  width: calc(50% - 10px); /* 2 kartu per baris dengan jarak */
+  margin-bottom: 20px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+/* Untuk layar yang lebih lebar, tampilkan 3-4 kartu per baris */
+@media (min-width: 1200px) {
+  .alasan-card {
+    width: calc(25% - 15px); /* 4 kartu per baris dengan jarak */
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .alasan-card {
+    width: calc(33.33% - 14px); /* 3 kartu per baris dengan jarak */
+  }
+}
+
+/* Mengatur gambar dalam kartu agar lebih lebar */
+.alasan-card img {
+  width: 100%;
+  height: 180px; /* Tinggi yang lebih proporsional */
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Mengatur teks dalam kartu */
+.alasan-card .card-content {
+  padding: 15px;
+}
+
+.alasan-card h3 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.alasan-card p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}/* Alternatif: menampilkan kartu dalam satu baris dengan scroll horizontal */
+.alasan-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding-bottom: 20px;
+  scrollbar-width: thin;
+}
+
+.alasan-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.alasan-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.alasan-container::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.alasan-container::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.alasan-card {
+  min-width: 300px; /* Lebar minimum untuk setiap kartu */
+  flex-shrink: 0;
+  /* ... gaya lainnya tetap sama ... */
+}
+/* Container untuk menata kartu */
+.alasan-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* Pusatkan kartu */
+  gap: 25px; /* Jarak antar kartu */
+}
+
+/* Gaya untuk setiap kartu */
+.alasan-card {
+  width: calc(50% - 12.5px); /* 2 kartu per baris di layar sedang */
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+/* --- YANG PALING PENTING: UNTUK GAMBAR --- */
+.alasan-card img {
+  width: 100%; /* Gambar memenuhi lebar penuh kartu */
+  height: 250px; /* TINGGI gambar yang lebih besar untuk tampilan yang memenuhi layar */
+  object-fit: cover; /* Agar gambar tidak pecah dan menutupi area */
+  object-position: center; /* Pusatkan fokus gambar */
+}
+
+/* Untuk layar yang sangat lebar (Desktop) */
+@media (min-width: 1200px) {
+  .alasan-card {
+    width: calc(33.33% - 17px); /* 3 kartu per baris */
+  }
+  .alasan-card img {
+    height: 280px; /* Tinggi gambar lebih besar lagi di desktop */
+  }
+}
+
+/* Untuk layar tablet */
+@media (max-width: 992px) {
+  .alasan-card {
+    width: calc(50% - 12.5px); /* 2 kartu per baris */
+  }
+}
+
+/* Untuk layar ponsel */
+@media (max-width: 768px) {
+  .alasan-card {
+    width: 100%; /* 1 kartu per baris */
+  }
+  .alasan-card img {
+    height: 220px; /* Sesuaikan tinggi untuk ponsel */
+  }
+}/* --- KODE CSS UNTUK GALERI FOTO --- */
+
+/* Container untuk grid gambar */
+.galeri-grid {
+  display: grid; /* Menggunakan Grid untuk tata letak yang rapi */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Buat grid yang responsif: minimal 300px per gambar, lalu bagi rata */
+  gap: 20px; /* Jarak antar gambar */
+  padding: 20px 0;
+}
+
+/* --- YANG PALING PENTING: UNTUK GAMBAR YANG LEBIH BESAR & RAPI --- */
+.galeri-grid img {
+  width: 100%; /* Lebar gambar mengikuti lebar kolom grid */
+  height: 300px; /* <<<--- INI DIA! Atur tinggi gambar agar lebih besar. Silakan naikkan jika perlu. */
+  object-fit: cover; /* WAJIB! Agar gambar memenuhi area tanpa pecah (dipotong rapi di tengah) */
+  object-position: center; /* Fokus gambar di tengah */
+  border-radius: 12px; /* Sudut melengkung biar lebih modern */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Beri bayangan agar tidak datar */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Efek transisi untuk hover */
+}
+
+/* Efek hover saat mouse di atas gambar (opsional, tapi bikin rapi) */
+.galeri-grid img:hover {
+  transform: scale(1.03); /* Gambar sedikit membesar saat disentuh */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15); /* Bayangan lebih tebal */
+}
+
+/* --- Responsif untuk Layar Kecil (Tablet & Ponsel) --- */
+@media (max-width: 768px) {
+  .galeri-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Ukuran minimum gambar lebih kecil di ponsel */
+    gap: 15px;
+  }
+  .galeri-grid img {
+    height: 250px; /* Sesuaikan tinggi gambar untuk layar ponsel */
+  }
+}
+/* ... (Kode CSS sebelumnya tetap sama) ... */
+
+/* Biaya Umroh (Layout Card) */
+.biaya-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+.biaya-card {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    padding-bottom: 1rem;
+}
+.biaya-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+.biaya-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 3px solid #d2b48c; /* Coklat susu */
+}
+.biaya-card h3 {
+    margin: 1rem 0 0.5rem;
+    color: #5d4e37;
+    font-size: 1.5rem;
+}
+.durasi {
+    color: #8b4513;
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+.harga {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #d2b48c;
+    margin: 0.5rem 0;
+}
+.harga span {
+    font-size: 0.9rem;
+    color: #5d4e37;
+}
+.fasilitas {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+    text-align: left;
+    max-width: 250px;
+    margin: 0 auto;
+}
+.fasilitas li {
+    padding: 0.3rem 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+.deskripsi {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 1rem;
+    line-height: 1.5;
+}
+.btn-card {
+    display: inline-block;
+    background-color: #d2b48c;
+    color: #5d4e37;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+    margin-top: 1rem;
+}
+.btn-card:hover {
+    background-color: #8b4513;
+    transform: scale(1.05);
+}
+.note {
+    font-style: italic;
+    color: #8b4513;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+/* Responsivitas untuk biaya cards */
+@media (max-width: 768px) {
+    .biaya-cards {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    .biaya-card {
+        margin: 0 1rem;
+    }
+}
+/* --- GAYA UNTUK SECTION BIAYA UMROH (VERSI LEBIH KECIL) --- */
+
+/* Judul Section (tidak perlu diubah) */
+.content-section {
+  padding: 60px 0;
+  text-align: center;
+}
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+.section-subtitle {
+  font-size: 1.1rem;
+  color: #7f8c8d;
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+}
+
+/* Grid untuk Kartu Paket (lebih rapat) */
+.paket-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Lebar minimum lebih kecil */
+  gap: 30px; /* Jarak antar kartu dikurangi */
+  margin-top: 40px;
+}
+
+/* Gaya Dasar Kartu */
+.paket-card {
+  background: #ffffff;
+  border-radius: 12px; /* Sudut sedikit lebih tajam */
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07); /* Bayangan lebih tipis */
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+/* Efek Hover */
+.paket-card:hover {
+  transform: translateY(-5px); /* Gerakan hover lebih kecil */
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Kartu (Gambar dan Badge) */
+.card-header {
+  position: relative;
+}
+.card-image {
+  width: 100%;
+  height: 180px; /* TINGGI GAMBAR DIKECILKAN */
+  object-fit: cover;
+  display: block;
+}
+.card-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: #e74c3c;
+  color: #fff;
+  padding: 5px 10px; /* Padding badge lebih kecil */
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Body Kartu (Konten) */
+.card-body {
+  padding: 20px; /* Padding dikecilkan */
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+.card-title {
+  font-size: 1.3rem; /* Ukuran judul lebih kecil */
+  font-weight: 600;
+  color: #34495e;
+  margin: 0 0 12px 0;
+}
+.card-info {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 15px 0;
+}
+.card-info li {
+  font-size: 0.9rem; /* Ukuran teks info lebih kecil */
+  color: #7f8c8d;
+  margin-bottom: 8px; /* Jarak antar baris lebih rapat */
+  display: flex;
+  align-items: center;
+}
+.card-info li i {
+  margin-right: 8px;
+  color: #3498db;
+  width: 16px;
+  text-align: center;
+}
+
+/* Footer Kartu (Harga dan Tombol) */
+.card-footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #ecf0f1;
+  padding-top: 15px; /* Padding footer lebih kecil */
+}
+.card-price {
+  text-align: left;
+}
+.card-price small {
+  font-size: 0.8rem; /* Teks "Mulai dari" lebih kecil */
+  color: #95a5a6;
+  display: block;
+}
+.card-price span {
+  font-size: 1.5rem; /* Ukuran harga lebih kecil */
+  font-weight: 700;
+  color: #2c3e50;
+}
+.btn-detail {
+  background-color: #3498db;
+  color: #ffffff;
+  padding: 8px 18px; /* Tombol lebih kecil */
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.85rem; /* Font tombol lebih kecil */
+  transition: background-color 0.3s ease;
+}
+.btn-detail:hover {
+  background-color: #2980b9;
+}
+
+/* Untuk Paket Unggulan (opsional) */
+.paket-card.featured {
+  border: 2px solid #f39c12;
+}
+.paket-card.featured .card-badge {
+  background-color: #f39c12;
+}
+
+/* Responsif untuk Ponsel */
+@media (max-width: 768px) {
+  .paket-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .section-title {
+    font-size: 2rem;
+  }
+  .card-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .btn-detail {
+    width: 100%;
+    text-align: center;
+  }
+}@media (max-width: 768px) {
+  /* Gaya untuk tablet */
+  .package-cards {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Gaya untuk mobile */
+  .package-cards {
+    display: flex;
+    flex-direction: column;
+  }
+  .card {
+    width: 100%;
+  }
+}
+.package-price {
+  font-size: 1.2rem; /* Kurangi dari ukuran yang lebih besar */
+  font-weight: bold;
+}/* Asumsikan kontainer kartu punya class 'paket-grid' */
+.paket-grid {
+  display: grid;
+  /* 
+    Membuat 3 kolom.
+    Setiap kolom memiliki lebar minimum 280px dan maksimal 1fr (mengisi sisa ruang).
+    Ini akan membuat kolom lebih kecil dan otomatis responsif.
+  */
+  grid-template-columns: repeat(3, minmax(280px, 1fr)); 
+  gap: 20px; /* Jarak antar kolom */
+  padding: 20px;
+}/* --- 1. Mengatur Ukuran Kolom (Grid) --- */
+/* Asumsikan kontainer kartu memiliki class 'paket-grid' */
+.paket-grid {
+  display: grid;
+  /* 
+    Kita kurangi ukuran minimum kolom dari 280px menjadi 260px.
+    Ini akan membuat setiap kartu lebih ramping.
+  */
+  grid-template-columns: repeat(3, minmax(260px, 1fr));
+  gap: 20px; /* Jarak antar kartu */
+  padding: 20px;
+}
+
+/* --- 2. Memperbesar Ukuran Gambar di Dalam Kartu --- */
+/* Asumsikan setiap kartu memiliki class 'paket-card' dan gambar ada di dalamnya */
+.paket-card img {
+  /* Atur tinggi gambar agar lebih besar dan seragam */
+  height: 220px; 
+  
+  /* Pastikan gambar memenuhi lebar kartu */
+  width: 100%;
+  
+  /* 
+    Ini adalah bagian terpenting!
+    'object-fit: cover' akan membuat gambar memenuhi area (220px tinggi)
+    tanpa terdistorsi atau memanjang. Gambar akan dipotong rapi jika perlu.
+  */
+  object-fit: cover; 
+  
+  /* Membuat sudut gambar sedikit melengkung (opsional) */
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+/* --- 3. (Opsional) Rapikan Konten di Bawah Gambar --- */
+.paket-card .card-content {
+  padding: 15px; /* Beri jarak agar teks tidak menempel ke tepi */
+}/* Langsung target iframe peta Google */
+iframe[src*="google.com/maps"] {
+  width: 100%; /* Buat lebarnya penuh */
+  height: 500px; /* Atur tinggi yang lebih besar */
+  border: none; /* Hilangkan border */
+}
+/* Membesarkan seluruh section visi-misi */
+#visi-misi {
+    padding: 120px 0;          /* tambah jarak atas–bawah */
+    max-width: 1100px;         /* lebar konten lebih besar */
+    margin: 0 auto;            /* center */
+    transform: scale(1.12);    /* memperbesar tampilan */
+    transform-origin: top center;
+}
+
+/* Membesarkan judul */
+#visi-misi h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+/* Membesarkan tombol tab */
+.vm-btn {
+    font-size: 20px;
+    padding: 14px 26px;
+    border-radius: 12px;
+}
+
+/* Membesarkan panel isi */
+.vm-panel {
+    font-size: 20px;
+    line-height: 1.8;
+    padding: 40px 50px;
+}
+/* === SECTION WRAPPER === */
+#visi-misi {
+    padding: 140px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* === TITLE === */
+#visi-misi h2 {
+    font-size: 45px;
+    font-weight: 700;
+    color: #6e4a23; /* gold-brown premium */
+    margin-bottom: 50px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+/* === TABS BUTTON === */
+.vm-btn {
+    font-size: 22px;
+    font-weight: 600;
+    padding: 16px 32px;
+    border-radius: 14px;
+    margin: 0 8px;
+    cursor: pointer;
+    background: #f4e5c4; /* gold soft */
+    transition: 0.3s ease;
+    border: 2px solid transparent;
+    color: #6e4a23;
+}
+
+input[type="radio"]:checked + .vm-btn {
+    background: linear-gradient(135deg, #d0a86e, #c89d5c);
+    color: white;
+    border-color: #b88a4b;
+    box-shadow: 0 6px 18px rgba(190, 145, 80, 0.35);
+}
+
+/* === PANEL CONTAINER === */
+.vm-panel {
+    margin-top: 40px;
+    background: #ffffff;
+    padding: 50px 60px;
+    border-radius: 20px;
+    font-size: 22px;
+    line-height: 1.9;
+    color: #444;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+    border-left: 8px solid #c9a164;
+    animation: fadeIn 0.4s ease;
+}
+
+/* === TEXT EMPHASIS === */
+.vm-panel p b {
+    color: #a2773d;
+    font-weight: 700;
+}
+
+/* === ANIMATION === */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* === SECTION WRAPPER === */
+#visi-misi {
+    padding: 140px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* === TITLE === */
+#visi-misi h2 {
+    font-size: 45px;
+    font-weight: 700;
+    color: #6e4a23; /* gold-brown premium */
+    margin-bottom: 50px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+/* === TABS BUTTON === */
+.vm-btn {
+    font-size: 22px;
+    font-weight: 600;
+    padding: 16px 32px;
+    border-radius: 14px;
+    margin: 0 8px;
+    cursor: pointer;
+    background: #f4e5c4; /* gold soft */
+    transition: 0.3s ease;
+    border: 2px solid transparent;
+    color: #6e4a23;
+}
+
+input[type="radio"]:checked + .vm-btn {
+    background: linear-gradient(135deg, #d0a86e, #c89d5c);
+    color: white;
+    border-color: #b88a4b;
+    box-shadow: 0 6px 18px rgba(190, 145, 80, 0.35);
+}
+
+/* === PANEL CONTAINER === */
+.vm-panel {
+    margin-top: 40px;
+    background: #ffffff;
+    padding: 50px 60px;
+    border-radius: 20px;
+    font-size: 22px;
+    line-height: 1.9;
+    color: #444;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+    border-left: 8px solid #c9a164;
+    animation: fadeIn 0.4s ease;
+}
+
+/* === TEXT EMPHASIS === */
+.vm-panel p b {
+    color: #a2773d;
+    font-weight: 700;
+}
+
+/* === ANIMATION === */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* === SECTION WRAPPER === */
+#visi-misi {
+    padding: 140px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* === TITLE === */
+#visi-misi h2 {
+    font-size: 45px;
+    font-weight: 700;
+    color: #6e4a23; /* gold-brown premium */
+    margin-bottom: 50px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+/* === TABS BUTTON === */
+.vm-btn {
+    font-size: 22px;
+    font-weight: 600;
+    padding: 16px 32px;
+    border-radius: 14px;
+    margin: 0 8px;
+    cursor: pointer;
+    background: #f4e5c4; /* gold soft */
+    transition: 0.3s ease;
+    border: 2px solid transparent;
+    color: #6e4a23;
+}
+
+input[type="radio"]:checked + .vm-btn {
+    background: linear-gradient(135deg, #d0a86e, #c89d5c);
+    color: white;
+    border-color: #b88a4b;
+    box-shadow: 0 6px 18px rgba(190, 145, 80, 0.35);
+}
+
+/* === PANEL CONTAINER === */
+.vm-panel {
+    margin-top: 40px;
+    background: #ffffff;
+    padding: 50px 60px;
+    border-radius: 20px;
+    font-size: 22px;
+    line-height: 1.9;
+    color: #444;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+    border-left: 8px solid #c9a164;
+    animation: fadeIn 0.4s ease;
+}
+
+/* === TEXT EMPHASIS === */
+.vm-panel p b {
+    color: #a2773d;
+    font-weight: 700;
+}
+
+/* === ANIMATION === */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* === SECTION WRAPPER === */
+#visi-misi {
+    padding: 140px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* === TITLE === */
+#visi-misi h2 {
+    font-size: 45px;
+    font-weight: 700;
+    color: #6e4a23; /* gold-brown premium */
+    margin-bottom: 50px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+/* === TABS BUTTON === */
+.vm-btn {
+    font-size: 22px;
+    font-weight: 600;
+    padding: 16px 32px;
+    border-radius: 14px;
+    margin: 0 8px;
+    cursor: pointer;
+    background: #f4e5c4; /* gold soft */
+    transition: 0.3s ease;
+    border: 2px solid transparent;
+    color: #6e4a23;
+}
+
+input[type="radio"]:checked + .vm-btn {
+    background: linear-gradient(135deg, #d0a86e, #c89d5c);
+    color: white;
+    border-color: #b88a4b;
+    box-shadow: 0 6px 18px rgba(190, 145, 80, 0.35);
+}
+
+/* === PANEL CONTAINER === */
+.vm-panel {
+    margin-top: 40px;
+    background: #ffffff;
+    padding: 50px 60px;
+    border-radius: 20px;
+    font-size: 22px;
+    line-height: 1.9;
+    color: #444;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.08);
+    border-left: 8px solid #c9a164;
+    animation: fadeIn 0.4s ease;
+}
+
+/* === TEXT EMPHASIS === */
+.vm-panel p b {
+    color: #a2773d;
+    font-weight: 700;
+}
+
+/* === ANIMATION === */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+#visi-misi {
+    padding: 140px 0 !important;
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+}
+
+#visi-misi h2 {
+    font-size: 45px !important;
+    margin-bottom: 40px !important;
+}
+
+.vm-btn {
+    font-size: 22px !important;
+    padding: 16px 32px !important;
+    border-radius: 14px !important;
+}
+
+.vm-panel {
+    font-size: 22px !important;
+    padding: 50px 60px !important;
+    border-radius: 20px !important;
+}
+ /* --- Pengaturan Umum & Font --- */
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+        :root {
+            --primary-color: #5D4037; /* Warna coklat tua dari gambar */
+            --secondary-color: #A1887F; /* Warna coklat muda/abu-abu */
+            --background-color: #F5F5F5; /* Warna latar belakang yang lembut */
+            --text-color: #333333;
+            --white-color: #FFFFFF;
+            --shadow-color: rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.7;
+        }
+
+        /* --- Container Utama Agar Memenuhi Layar --- */
+        .visi-misi-container {
+            min-height: 100vh; /* Membuat container setinggi layar viewport */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        /* --- Judul Besar --- */
+        .visi-misi-container h2 {
+            font-size: 3.5rem; /* Ukuran font yang jauh lebih besar */
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 50px; /* Jarak yang lebih besar di bawah judul */
+            letter-spacing: 1px;
+        }
+
+        /* --- Area Tab (Tombol Visi & Misi) --- */
+        .vm-tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--secondary-color);
+            width: 100%;
+            max-width: 600px;
+        }
+
+        /* Sembunyikan radio button asli */
+        .vm-tabs input[type="radio"] {
+            display: none;
+        }
+
+        .vm-tabs label {
+            font-size: 1.5rem; /* Ukuran font tombol lebih besar */
+            font-weight: 600;
+            padding: 15px 40px; /* Padding lebih besar untuk tombol yang lebih lega */
+            cursor: pointer;
+            color: var(--secondary-color);
+            background-color: transparent;
+            border-bottom: 4px solid transparent;
+            transition: all 0.3s ease;
+            flex-grow: 1;
+        }
+
+        /* Gaya tombol saat aktif/dipilih */
+        .vm-tabs input[type="radio"]:checked + label {
+            color: var(--primary-color);
+            border-bottom-color: var(--primary-color);
+        }
+        
+        /* --- Panel Konten (Kartu Visi/Misi) --- */
+        .vm-panels {
+            width: 100%;
+            max-width: 800px; /* Lebar maksimum agar teks tidak terlalu lebar */
+        }
+
+        .vm-panel {
+            background-color: var(--white-color);
+            padding: 50px 60px; /* Padding yang jauh lebih besar di dalam kartu */
+            border-radius: 12px;
+            box-shadow: 0 10px 30px var(--shadow-color); /* Bayangan yang lebih tebal */
+            display: none; /* Sembunyikan semua panel secara default */
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        /* Tampilkan panel yang sesuai saat tombol dipilih */
+        #visi-tab:checked ~ .vm-panels #visi-panel,
+        #misi-tab:checked ~ .vm-panels #misi-panel {
+            display: block;
+        }
+
+        .vm-panel p {
+            font-size: 1.3rem; /* Ukuran teks konten yang lebih besar */
+            color: var(--text-color);
+            text-align: justify; /* Rata kiri-kanan agar lebih rapi */
+        }
+
+        /* Animasi sederhana saat muncul */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* --- Responsive Design untuk Perangkat Kecil --- */
+        @media (max-width: 768px) {
+            .visi-misi-container h2 {
+                font-size: 2.5rem;
+            }
+
+            .vm-tabs label {
+                font-size: 1.2rem;
+                padding: 12px 20px;
+            }
+
+            .vm-panel {
+                padding: 30px 25px;
+            }
+
+            .vm-panel p {
+                font-size: 1.1rem;
+                text-align: left; /* Di ponsel, rata kiri lebih mudah dibaca */
+            }
+        } /* --- Pengaturan Umum & Font --- */
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+        :root {
+            --primary-color: #5D4037; /* Warna coklat tua dari gambar */
+            --secondary-color: #A1887F; /* Warna coklat muda/abu-abu */
+            --background-color: #F5F5F5; /* Warna latar belakang yang lembut */
+            --text-color: #333333;
+            --white-color: #FFFFFF;
+            --shadow-color: rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.7;
+        }
+
+        /* --- Container Utama Agar Memenuhi Layar --- */
+        .visi-misi-container {
+            min-height: 100vh; /* Membuat container setinggi layar viewport */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        /* --- Judul Besar --- */
+        .visi-misi-container h2 {
+            font-size: 3.5rem; /* Ukuran font yang jauh lebih besar */
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 50px; /* Jarak yang lebih besar di bawah judul */
+            letter-spacing: 1px;
+        }
+
+        /* --- Area Tab (Tombol Visi & Misi) --- */
+        .vm-tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--secondary-color);
+            width: 100%;
+            max-width: 600px;
+        }
+
+        /* Sembunyikan radio button asli */
+        .vm-tabs input[type="radio"] {
+            display: none;
+        }
+
+        .vm-tabs label {
+            font-size: 1.5rem; /* Ukuran font tombol lebih besar */
+            font-weight: 600;
+            padding: 15px 40px; /* Padding lebih besar untuk tombol yang lebih lega */
+            cursor: pointer;
+            color: var(--secondary-color);
+            background-color: transparent;
+            border-bottom: 4px solid transparent;
+            transition: all 0.3s ease;
+            flex-grow: 1;
+        }
+
+        /* Gaya tombol saat aktif/dipilih */
+        .vm-tabs input[type="radio"]:checked + label {
+            color: var(--primary-color);
+            border-bottom-color: var(--primary-color);
+        }
+        
+        /* --- Panel Konten (Kartu Visi/Misi) --- */
+        .vm-panels {
+            width: 100%;
+            max-width: 800px; /* Lebar maksimum agar teks tidak terlalu lebar */
+        }
+
+        .vm-panel {
+            background-color: var(--white-color);
+            padding: 50px 60px; /* Padding yang jauh lebih besar di dalam kartu */
+            border-radius: 12px;
+            box-shadow: 0 10px 30px var(--shadow-color); /* Bayangan yang lebih tebal */
+            display: none; /* Sembunyikan semua panel secara default */
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        /* Tampilkan panel yang sesuai saat tombol dipilih */
+        #visi-tab:checked ~ .vm-panels #visi-panel,
+        #misi-tab:checked ~ .vm-panels #misi-panel {
+            display: block;
+        }
+
+        .vm-panel p {
+            font-size: 1.3rem; /* Ukuran teks konten yang lebih besar */
+            color: var(--text-color);
+            text-align: justify; /* Rata kiri-kanan agar lebih rapi */
+        }
+
+        /* Animasi sederhana saat muncul */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* --- Responsive Design untuk Perangkat Kecil --- */
+        @media (max-width: 768px) {
+            .visi-misi-container h2 {
+                font-size: 2.5rem;
+            }
+
+            .vm-tabs label {
+                font-size: 1.2rem;
+                padding: 12px 20px;
+            }
+
+            .vm-panel {
+                padding: 30px 25px;
+            }
+
+            .vm-panel p {
+                font-size: 1.1rem;
+                text-align: left; /* Di ponsel, rata kiri lebih mudah dibaca */
+            }
+        } /* --- Pengaturan Umum & Font --- */
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+        :root {
+            --primary-color: #5D4037; /* Warna coklat tua dari gambar */
+            --secondary-color: #A1887F; /* Warna coklat muda/abu-abu */
+            --background-color: #F5F5F5; /* Warna latar belakang yang lembut */
+            --text-color: #333333;
+            --white-color: #FFFFFF;
+            --shadow-color: rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.7;
+        }
+
+        /* --- Container Utama Agar Memenuhi Layar --- */
+        .visi-misi-container {
+            min-height: 100vh; /* Membuat container setinggi layar viewport */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        /* --- Judul Besar --- */
+        .visi-misi-container h2 {
+            font-size: 3.5rem; /* Ukuran font yang jauh lebih besar */
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 50px; /* Jarak yang lebih besar di bawah judul */
+            letter-spacing: 1px;
+        }
+
+        /* --- Area Tab (Tombol Visi & Misi) --- */
+        .vm-tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--secondary-color);
+            width: 100%;
+            max-width: 600px;
+        }
+
+        /* Sembunyikan radio button asli */
+        .vm-tabs input[type="radio"] {
+            display: none;
+        }
+
+        .vm-tabs label {
+            font-size: 1.5rem; /* Ukuran font tombol lebih besar */
+            font-weight: 600;
+            padding: 15px 40px; /* Padding lebih besar untuk tombol yang lebih lega */
+            cursor: pointer;
+            color: var(--secondary-color);
+            background-color: transparent;
+            border-bottom: 4px solid transparent;
+            transition: all 0.3s ease;
+            flex-grow: 1;
+        }
+
+        /* Gaya tombol saat aktif/dipilih */
+        .vm-tabs input[type="radio"]:checked + label {
+            color: var(--primary-color);
+            border-bottom-color: var(--primary-color);
+        }
+        
+        /* --- Panel Konten (Kartu Visi/Misi) --- */
+        .vm-panels {
+            width: 100%;
+            max-width: 800px; /* Lebar maksimum agar teks tidak terlalu lebar */
+        }
+
+        .vm-panel {
+            background-color: var(--white-color);
+            padding: 50px 60px; /* Padding yang jauh lebih besar di dalam kartu */
+            border-radius: 12px;
+            box-shadow: 0 10px 30px var(--shadow-color); /* Bayangan yang lebih tebal */
+            display: none; /* Sembunyikan semua panel secara default */
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        /* Tampilkan panel yang sesuai saat tombol dipilih */
+        #visi-tab:checked ~ .vm-panels #visi-panel,
+        #misi-tab:checked ~ .vm-panels #misi-panel {
+            display: block;
+        }
+
+        .vm-panel p {
+            font-size: 1.3rem; /* Ukuran teks konten yang lebih besar */
+            color: var(--text-color);
+            text-align: justify; /* Rata kiri-kanan agar lebih rapi */
+        }
+
+        /* Animasi sederhana saat muncul */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* --- Responsive Design untuk Perangkat Kecil --- */
+        @media (max-width: 768px) {
+            .visi-misi-container h2 {
+                font-size: 2.5rem;
+            }
+
+            .vm-tabs label {
+                font-size: 1.2rem;
+                padding: 12px 20px;
+            }
+
+            .vm-panel {
+                padding: 30px 25px;
+            }
+
+            .vm-panel p {
+                font-size: 1.1rem;
+                text-align: left; /* Di ponsel, rata kiri lebih mudah dibaca */
+            }
+        } /* --- Pengaturan Umum & Font --- */
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+        :root {
+            --primary-color: #5D4037; /* Warna coklat tua dari gambar */
+            --secondary-color: #A1887F; /* Warna coklat muda/abu-abu */
+            --background-color: #F5F5F5; /* Warna latar belakang yang lembut */
+            --text-color: #333333;
+            --white-color: #FFFFFF;
+            --shadow-color: rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.7;
+        }
+
+        /* --- Container Utama Agar Memenuhi Layar --- */
+        .visi-misi-container {
+            min-height: 100vh; /* Membuat container setinggi layar viewport */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        /* --- Judul Besar --- */
+        .visi-misi-container h2 {
+            font-size: 3.5rem; /* Ukuran font yang jauh lebih besar */
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 50px; /* Jarak yang lebih besar di bawah judul */
+            letter-spacing: 1px;
+        }
+
+        /* --- Area Tab (Tombol Visi & Misi) --- */
+        .vm-tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--secondary-color);
+            width: 100%;
+            max-width: 600px;
+        }
+
+        /* Sembunyikan radio button asli */
+        .vm-tabs input[type="radio"] {
+            display: none;
+        }
+
+        .vm-tabs label {
+            font-size: 1.5rem; /* Ukuran font tombol lebih besar */
+            font-weight: 600;
+            padding: 15px 40px; /* Padding lebih besar untuk tombol yang lebih lega */
+            cursor: pointer;
+            color: var(--secondary-color);
+            background-color: transparent;
+            border-bottom: 4px solid transparent;
+            transition: all 0.3s ease;
+            flex-grow: 1;
+        }
+
+        /* Gaya tombol saat aktif/dipilih */
+        .vm-tabs input[type="radio"]:checked + label {
+            color: var(--primary-color);
+            border-bottom-color: var(--primary-color);
+        }
+        
+        /* --- Panel Konten (Kartu Visi/Misi) --- */
+        .vm-panels {
+            width: 100%;
+            max-width: 800px; /* Lebar maksimum agar teks tidak terlalu lebar */
+        }
+
+        .vm-panel {
+            background-color: var(--white-color);
+            padding: 50px 60px; /* Padding yang jauh lebih besar di dalam kartu */
+            border-radius: 12px;
+            box-shadow: 0 10px 30px var(--shadow-color); /* Bayangan yang lebih tebal */
+            display: none; /* Sembunyikan semua panel secara default */
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        /* Tampilkan panel yang sesuai saat tombol dipilih */
+        #visi-tab:checked ~ .vm-panels #visi-panel,
+        #misi-tab:checked ~ .vm-panels #misi-panel {
+            display: block;
+        }
+
+        .vm-panel p {
+            font-size: 1.3rem; /* Ukuran teks konten yang lebih besar */
+            color: var(--text-color);
+            text-align: justify; /* Rata kiri-kanan agar lebih rapi */
+        }
+
+        /* Animasi sederhana saat muncul */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* --- Responsive Design untuk Perangkat Kecil --- */
+        @media (max-width: 768px) {
+            .visi-misi-container h2 {
+                font-size: 2.5rem;
+            }
+
+            .vm-tabs label {
+                font-size: 1.2rem;
+                padding: 12px 20px;
+            }
+
+            .vm-panel {
+                padding: 30px 25px;
+            }
+
+            .vm-panel p {
+                font-size: 1.1rem;
+                text-align: left; /* Di ponsel, rata kiri lebih mudah dibaca */
+            }
+        } /* --- Pengaturan Umum & Font --- */
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+        :root {
+            --primary-color: #5D4037; /* Warna coklat tua dari gambar */
+            --secondary-color: #A1887F; /* Warna coklat muda/abu-abu */
+            --background-color: #F5F5F5; /* Warna latar belakang yang lembut */
+            --text-color: #333333;
+            --white-color: #FFFFFF;
+            --shadow-color: rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.7;
+        }
+
+        /* --- Container Utama Agar Memenuhi Layar --- */
+        .visi-misi-container {
+            min-height: 100vh; /* Membuat container setinggi layar viewport */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        /* --- Judul Besar --- */
+        .visi-misi-container h2 {
+            font-size: 3.5rem; /* Ukuran font yang jauh lebih besar */
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 50px; /* Jarak yang lebih besar di bawah judul */
+            letter-spacing: 1px;
+        }
+
+        /* --- Area Tab (Tombol Visi & Misi) --- */
+        .vm-tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--secondary-color);
+            width: 100%;
+            max-width: 600px;
+        }
+
+        /* Sembunyikan radio button asli */
+        .vm-tabs input[type="radio"] {
+            display: none;
+        }
+
+        .vm-tabs label {
+            font-size: 1.5rem; /* Ukuran font tombol lebih besar */
+            font-weight: 600;
+            padding: 15px 40px; /* Padding lebih besar untuk tombol yang lebih lega */
+            cursor: pointer;
+            color: var(--secondary-color);
+            background-color: transparent;
+            border-bottom: 4px solid transparent;
+            transition: all 0.3s ease;
+            flex-grow: 1;
+        }
+
+        /* Gaya tombol saat aktif/dipilih */
+        .vm-tabs input[type="radio"]:checked + label {
+            color: var(--primary-color);
+            border-bottom-color: var(--primary-color);
+        }
+        
+        /* --- Panel Konten (Kartu Visi/Misi) --- */
+        .vm-panels {
+            width: 100%;
+            max-width: 800px; /* Lebar maksimum agar teks tidak terlalu lebar */
+        }
+
+        .vm-panel {
+            background-color: var(--white-color);
+            padding: 50px 60px; /* Padding yang jauh lebih besar di dalam kartu */
+            border-radius: 12px;
+            box-shadow: 0 10px 30px var(--shadow-color); /* Bayangan yang lebih tebal */
+            display: none; /* Sembunyikan semua panel secara default */
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        /* Tampilkan panel yang sesuai saat tombol dipilih */
+        #visi-tab:checked ~ .vm-panels #visi-panel,
+        #misi-tab:checked ~ .vm-panels #misi-panel {
+            display: block;
+        }
+
+        .vm-panel p {
+            font-size: 1.3rem; /* Ukuran teks konten yang lebih besar */
+            color: var(--text-color);
+            text-align: justify; /* Rata kiri-kanan agar lebih rapi */
+        }
+
+        /* Animasi sederhana saat muncul */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* --- Responsive Design untuk Perangkat Kecil --- */
+        @media (max-width: 768px) {
+            .visi-misi-container h2 {
+                font-size: 2.5rem;
+            }
+
+            .vm-tabs label {
+                font-size: 1.2rem;
+                padding: 12px 20px;
+            }
+
+            .vm-panel {
+                padding: 30px 25px;
+            }
+
+            .vm-panel p {
+                font-size: 1.1rem;
+                text-align: left; /* Di ponsel, rata kiri lebih mudah dibaca */
+            }
+        }
